@@ -1,0 +1,26 @@
+{
+  "name": "nodejs-hw",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "type":"module",
+  "scripts": {
+    "dev": "nodemon src/index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Zelenskyi-Bohdan/nodejs-hw.git"
+  },
+  "keywords": [],
+  "bugs": {
+    "url": "https://github.com/Zelenskyi-Bohdan/nodejs-hw/issues"
+  },
+  "homepage": "https://github.com/Zelenskyi-Bohdan/nodejs-hw#readme",
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "nodemon": "^3.1.14"
+  }
+}
