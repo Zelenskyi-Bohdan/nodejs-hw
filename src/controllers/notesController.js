@@ -1,6 +1,10 @@
 import createHttpError from 'http-errors';
 import { Note } from '../models/note.js';
 
+export const indexRoute = (req, res) => {
+  res.status(200).json({ message: 'Hello world!' });
+};
+
 export const getAllNotes = async (req, res) => {
   const notes = await Note.find();
 
