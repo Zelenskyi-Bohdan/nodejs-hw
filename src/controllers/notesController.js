@@ -34,3 +34,18 @@ export const deleteNote = async (req, res) => {
 
   res.status(200).json(note);
 };
+
+export const updateNote = async (req, res) => {
+  const { noteId } = req.params;
+  const note = await Note.findOneAndUpdate(
+    { _id: noteId },
+    req.body,
+    { returnDocument: "after" }
+);
+
+  if (!note) {
+    throw createHttpError(404, 'Note not found');
+  }
+
+  res.status(200).json(note);
+};
