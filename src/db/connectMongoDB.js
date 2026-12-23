@@ -1,5 +1,8 @@
 import mongoose from 'mongoose';
 
+import dns from 'node:dns/promises';
+dns.setServers(['1.1.1.1', '8.8.8.8']);
+
 export const connectMongoDB = async () => {
   try {
     const mongoURL = process.env.MONGO_URL;

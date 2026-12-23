@@ -17,7 +17,7 @@ const noteSchema = new Schema(
       required: true,
       enum: ['Work', 'Personal', 'Meeting', 'Shopping', 'Ideas', 'Travel', 'Finance',
         'Health', 'Important', 'Todo'],
-      default: 'ToDo'
+      default: 'Todo'
     }
   },
   {
@@ -26,4 +26,4 @@ const noteSchema = new Schema(
   },
 );
 
-export const Note = model('Student', noteSchema);
+export const Note = model('Note', noteSchema);
